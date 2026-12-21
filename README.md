@@ -64,4 +64,4 @@ Product data and images from [Open Food Facts](https://world.openfoodfacts.org) 
 decoding by [ZXing](https://github.com/zxing-js/browser) (MIT / Apache-2.0). Scores are informational, not
 medical advice.
 
-Built by [Shiva Chinthalacheruvu](https://shivacheruvu.github.io) with Claude.
+Built by [Shiva Chinthalacheruvu](https://shivacheruvu.github.io).
